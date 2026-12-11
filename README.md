@@ -1,3 +1,5 @@
+> **Archived (2026-12-12).** Development continues in a private repository; this repository is read-only and no longer maintained. Its last state stays available as a reference.
+
 # audiobookshelf-alexa
 
 A personal-use Alexa skill that streams audiobooks from a self-hosted
